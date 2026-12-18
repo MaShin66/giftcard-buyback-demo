@@ -1,0 +1,19 @@
+{
+  "name": "wishket-demo-160116-codex",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 5261 --strictPort",
+    "build": "vite build",
+    "deploy": "npm run build && cd dist && touch .nojekyll && rm -rf .git && git init -q -b gh-pages && git add -A && git commit -qm deploy && git push -qf https://github.com/MaShin66/giftcard-buyback-demo.git gh-pages"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "vite": "^6.4.0"
+  }
+}
